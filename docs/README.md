@@ -2,8 +2,9 @@
 
 ## Current state
 
-ReKonr is undergoing a documentation-only canonical product reset. The packet
-below is ready for human review; it is not implementation authority.
+The documentation-only canonical product reset is merged. Phase 2 migration
+planning is now being prepared for human review. Neither the reset packet nor
+the Phase 2 planning packet is implementation authority.
 
 ## Canonical product-reset packet
 
@@ -16,6 +17,19 @@ Read in this order:
 5. [`product-reset/REKONR_PHASED_IMPLEMENTATION_PLAN.md`](product-reset/REKONR_PHASED_IMPLEMENTATION_PLAN.md)
 6. [`product-reset/REKONR_LEGACY_MIGRATION_DECISION.md`](product-reset/REKONR_LEGACY_MIGRATION_DECISION.md)
 
+## Phase 2 migration-planning packet
+
+Read in this order:
+
+1. [`migration/REKONR_LEGACY_ASSET_LEDGER.md`](migration/REKONR_LEGACY_ASSET_LEDGER.md)
+2. [`migration/REKONR_PHASE_2_DECISION_REGISTER.md`](migration/REKONR_PHASE_2_DECISION_REGISTER.md)
+3. [`migration/REKONR_MIGRATION_EXECUTION_PLAN.md`](migration/REKONR_MIGRATION_EXECUTION_PLAN.md)
+
+All dispositions and target-architecture choices in this packet remain
+proposed until Audio approves them. Approval of the packet will authorize
+planning decisions only; each migration batch still requires a separate task
+spec and explicit `proceed`.
+
 ## Decision log
 
 - [`DECISIONS.md`](DECISIONS.md)
@@ -25,3 +39,4 @@ Read in this order:
 - [`../AGENTS.md`](../AGENTS.md)
 - [`AGENTS.md`](AGENTS.md)
 - [`product-reset/AGENTS.md`](product-reset/AGENTS.md)
+- [`migration/AGENTS.md`](migration/AGENTS.md)
