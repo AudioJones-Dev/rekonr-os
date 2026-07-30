@@ -10,6 +10,8 @@ documentation.
 - This folder owns durable documentation and its index.
 - The repository root owns project-wide operating and approval rules.
 - `product-reset/` owns the canonical reset review packet.
+- `migration/` owns the Phase 2 legacy-asset ledger, proposed architecture
+  decisions, and gated migration-batch plan.
 
 ## Local Contracts
 
@@ -39,3 +41,4 @@ documentation.
 ## Child DOX Index
 
 - `product-reset/AGENTS.md` — ReKonr canonical product-reset packet.
+- `migration/AGENTS.md` — Phase 2 migration-planning packet.

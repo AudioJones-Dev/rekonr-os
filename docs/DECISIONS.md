@@ -2,7 +2,7 @@
 
 ## ADR-0001 — Canonical product reset review
 
-**Status:** Proposed
+**Status:** Accepted
 
 **Date:** 2026-07-28
 
@@ -19,7 +19,7 @@ Current AJ Digital architecture assigns canonical tenant, client, CRM,
 workflow, deliverable, approval, audit, attribution, and business-memory
 responsibilities outside ReKonr.
 
-### Proposed decision
+### Decision
 
 - Use `rekonr-os` as the canonical repository.
 - Define ReKonr as an evidence-driven revenue-leak and operating-constraint
@@ -40,5 +40,43 @@ responsibilities outside ReKonr.
 
 ### Supersession
 
-If the proposed decision changes during review, amend the six-document packet
-and this ADR before merge. Do not silently preserve contradictory language.
+This decision was accepted through the merged documentation-only canonical
+reset. Any later change must use a superseding ADR; do not silently preserve
+contradictory language.
+
+## ADR-0002 — Phase 2 is migration-ledger planning only
+
+**Status:** Accepted
+
+**Date:** 2026-07-29
+
+### Context
+
+The canonical reset assigns `AJ-REKONR` the role of selective migration source.
+Before any code is copied, Phase 2 requires an evidence-linked asset ledger,
+explicit target-architecture decisions, security and ownership review, and
+human approval of proposed dispositions.
+
+Live repository inspection also found unmerged work in both repositories. An
+open pull request or locally present worktree is evidence to review, not
+authority to merge, close, copy, or implement it.
+
+### Decision
+
+- This change unit may add or amend Markdown planning documents only.
+- Inventory committed assets and open pull-request deltas without reading
+  ignored secret-bearing files.
+- Classify assets as `migrate`, `adapt`, `reference`, or `reject`.
+- Keep every asset disposition and unresolved architecture choice explicitly
+  proposed for human review.
+- Do not copy code, add dependencies, create schemas, run credentialed smoke
+  scripts, close legacy pull requests, archive a repository, or begin runtime
+  implementation.
+
+### Consequences
+
+- Merging the Phase 2 planning pull request records an approved ledger and
+  decisions only.
+- Each executable migration batch requires its own minimum PRD, safety review,
+  validation criteria, and explicit `proceed`.
+- Repository archival remains a separate post-migration decision.
